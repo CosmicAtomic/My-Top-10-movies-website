@@ -30,8 +30,8 @@ A Flask web app that lets you curate and rank your personal top 10 movies list. 
 
 1. Clone the repository:
    ```
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
+   git clone https://github.com/CosmicAtomic/My-Top-10-movies-website.git
+   cd My-Top-10-movies-website
    ```
 
 2. Create and activate a virtual environment:
